@@ -1,0 +1,42 @@
+# ---- runtime state & secrets (never commit) ----
+config.ini
+config.json
+secrets.h
+.env
+*.log
+*.log.*
+*.pid
+data.json
+__pycache__/
+*.pyc
+# ---- signing keys (NEVER commit a private key) ----
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.key
+keystore/
+# ---- build artefacts ----
+build/
+dist/
+bin/
+obj/
+.vs/
+*.apk
+*.idsig
+*.exe
+*.dll
+*.pdb
+# ---- bundled third-party binaries ----
+*.jar
+*.aar
+# ---- large model / sample files ----
+model/
+*.onnx
+*.npy
+*.wav
+# ---- per-project runtime files ----
+PowerMate.ini
+PowerMate.curve
+shot.png
+setup-log.txt
